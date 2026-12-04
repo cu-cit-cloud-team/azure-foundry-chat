@@ -1,3 +1,36 @@
+## [2026.12.0](https://github.com/cu-cit-cloud-team/azure-foundry-chat/compare/v2026.11.1...v2026.12.0) (2026-12-04)
+
+### 🔧 Chores
+
+* **deps-dev:** bump autoprefixer (#2884) ([165559f](https://github.com/cu-cit-cloud-team/azure-foundry-chat/commit/165559f71f29059d173b817e7bd33bc14e6bb7d0)), references [#2884](https://github.com/cu-cit-cloud-team/azure-foundry-chat/issues/2884)
+* **deps-dev:** bump cssnano from 9.9.0 to 10.0.0 (#2892) ([d05ca90](https://github.com/cu-cit-cloud-team/azure-foundry-chat/commit/d05ca9091ea2c2af3868adfd6f518e2bf288602b)), references [#2892](https://github.com/cu-cit-cloud-team/azure-foundry-chat/issues/2892)
+* **deps-dev:** bump cz-git from 1.14.0 to 1.14.1 (#2887) ([0cbf786](https://github.com/cu-cit-cloud-team/azure-foundry-chat/commit/0cbf7864c73f4828023e62b46ddad2ee302dcf37)), references [#2887](https://github.com/cu-cit-cloud-team/azure-foundry-chat/issues/2887)
+* **deps-dev:** bump eslint from 10.15.0 to 10.16.0 in the eslint group (#2883) ([a23c33d](https://github.com/cu-cit-cloud-team/azure-foundry-chat/commit/a23c33d552c334ac89abc3b4ac15632ab943779c)), references [#2883](https://github.com/cu-cit-cloud-team/azure-foundry-chat/issues/2883)
+* **deps-dev:** bump eslint-config-prettier (#2877) ([ba26fed](https://github.com/cu-cit-cloud-team/azure-foundry-chat/commit/ba26feddd19e703e59ddf5969e0ea48feadab988)), references [#2877](https://github.com/cu-cit-cloud-team/azure-foundry-chat/issues/2877)
+* **deps-dev:** bump oxfmt from 0.80.0 to 0.81.0 (#2894) ([e65b275](https://github.com/cu-cit-cloud-team/azure-foundry-chat/commit/e65b275617775a16fc97a877157dd0dc1c0328bf)), references [#2894](https://github.com/cu-cit-cloud-team/azure-foundry-chat/issues/2894)
+* **deps-dev:** bump oxlint from 1.95.0 to 1.96.0 (#2895) ([9787713](https://github.com/cu-cit-cloud-team/azure-foundry-chat/commit/97877139b292e9b6c4804328270cafb5f242a447)), references [#2895](https://github.com/cu-cit-cloud-team/azure-foundry-chat/issues/2895)
+* **deps-dev:** bump postcss from 8.5.33 to 8.5.34 in the postcss group (#2878) ([d834e10](https://github.com/cu-cit-cloud-team/azure-foundry-chat/commit/d834e1013c129f2754320a70f0ca88e2e65a354c)), references [#2878](https://github.com/cu-cit-cloud-team/azure-foundry-chat/issues/2878)
+* **deps-dev:** bump the types group with 2 updates (#2876) ([dbfba96](https://github.com/cu-cit-cloud-team/azure-foundry-chat/commit/dbfba9662ad8ff295458993554205a7c926c390a)), references [#2876](https://github.com/cu-cit-cloud-team/azure-foundry-chat/issues/2876)
+* **deps/deps-dev/overrides:** bump several ([932b3ff](https://github.com/cu-cit-cloud-team/azure-foundry-chat/commit/932b3ffad362948ece83b59203c571d7461c8b14))
+* **deps:** bump jotai from 3.0.2 to 3.1.0 (#2896) ([dbf0632](https://github.com/cu-cit-cloud-team/azure-foundry-chat/commit/dbf0632c09522a66acbebb7abc4bb9beaeeefb8f)), references [#2896](https://github.com/cu-cit-cloud-team/azure-foundry-chat/issues/2896)
+* **deps:** bump lucide-react from 1.79.0 to 1.82.0 (#2879) ([38cd3b0](https://github.com/cu-cit-cloud-team/azure-foundry-chat/commit/38cd3b071b2a15a1ded46b05c07f3ec68b3dc1a6)), references [#2879](https://github.com/cu-cit-cloud-team/azure-foundry-chat/issues/2879)
+* **deps:** bump lucide-react from 1.82.0 to 1.83.0 (#2885) ([f81c940](https://github.com/cu-cit-cloud-team/azure-foundry-chat/commit/f81c940829ce202604830ca50b82bf37ee686960)), references [#2885](https://github.com/cu-cit-cloud-team/azure-foundry-chat/issues/2885)
+* **deps:** bump lucide-react from 1.83.0 to 1.84.0 (#2888) ([96fd69b](https://github.com/cu-cit-cloud-team/azure-foundry-chat/commit/96fd69bcaa30340bcc1ce726a94c7c8ac2d74e7c)), references [#2888](https://github.com/cu-cit-cloud-team/azure-foundry-chat/issues/2888)
+* **deps:** bump lucide-react from 1.84.0 to 1.85.0 (#2897) ([5e698ac](https://github.com/cu-cit-cloud-team/azure-foundry-chat/commit/5e698ac54b38db163e9f55cb85d9631657e7a5bc)), references [#2897](https://github.com/cu-cit-cloud-team/azure-foundry-chat/issues/2897)
+* **deps:** bump openai from 7.63.0 to 7.65.0 (#2886) ([52f0ada](https://github.com/cu-cit-cloud-team/azure-foundry-chat/commit/52f0ada2b04271f937e143a30329b2f77eaffc0b)), references [#2886](https://github.com/cu-cit-cloud-team/azure-foundry-chat/issues/2886)
+* **deps:** bump openai from 7.65.0 to 7.66.0 (#2893) ([71da5f0](https://github.com/cu-cit-cloud-team/azure-foundry-chat/commit/71da5f0e40e9379656374d4102da5f07fef4ead4)), references [#2893](https://github.com/cu-cit-cloud-team/azure-foundry-chat/issues/2893)
+* **deps:** bump remend from 1.5.0 to 1.5.1 (#2881) ([a529403](https://github.com/cu-cit-cloud-team/azure-foundry-chat/commit/a529403160ad32ed22b1a61e9efb8c1f20fc7057)), references [#2881](https://github.com/cu-cit-cloud-team/azure-foundry-chat/issues/2881)
+* **deps:** bump streamdown from 2.8.0 to 2.8.1 (#2880) ([db02e33](https://github.com/cu-cit-cloud-team/azure-foundry-chat/commit/db02e33136034f9662bb1f53a21c5413f6eec69a)), references [#2880](https://github.com/cu-cit-cloud-team/azure-foundry-chat/issues/2880)
+* **deps:** bump tailwind-merge (#2891) ([e5e70b2](https://github.com/cu-cit-cloud-team/azure-foundry-chat/commit/e5e70b26483e641646fdea03e801e3d93eab16eb)), references [#2891](https://github.com/cu-cit-cloud-team/azure-foundry-chat/issues/2891)
+* **deps:** bump the ai group with 2 updates (#2890) ([96ca29b](https://github.com/cu-cit-cloud-team/azure-foundry-chat/commit/96ca29bc35a1c7c5736d22f88c3ac9a4f7d7616b)), references [#2890](https://github.com/cu-cit-cloud-team/azure-foundry-chat/issues/2890)
+* **deps:** bump the ai group with 3 updates (#2882) ([95509b0](https://github.com/cu-cit-cloud-team/azure-foundry-chat/commit/95509b00e96609d97f399a26280ed6ceec6f8c19)), references [#2882](https://github.com/cu-cit-cloud-team/azure-foundry-chat/issues/2882)
+* **deps:** bump the ai group with 7 updates (#2875) ([1049a10](https://github.com/cu-cit-cloud-team/azure-foundry-chat/commit/1049a10ba88236280aa9aef95ead6fa337cc68ff)), references [#2875](https://github.com/cu-cit-cloud-team/azure-foundry-chat/issues/2875)
+* **deps:** bump the ai group with 7 updates (#2889) ([ae84824](https://github.com/cu-cit-cloud-team/azure-foundry-chat/commit/ae8482465db8cb3339bfc0352ce5a9cc7c12cb43)), references [#2889](https://github.com/cu-cit-cloud-team/azure-foundry-chat/issues/2889)
+
+### 🐛 Fixes
+
+* **postcss.config:** updates for latest version ([9a5158b](https://github.com/cu-cit-cloud-team/azure-foundry-chat/commit/9a5158bb910f0c5386ed27260461c0442e3ae39c))
+
 ## [2026.11.1](https://github.com/cu-cit-cloud-team/azure-foundry-chat/compare/v1.0.0-beta.65...v2026.11.1) (2026-11-24)
 
 ### 🏗️ Build System
