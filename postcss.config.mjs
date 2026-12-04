@@ -2,9 +2,7 @@ const config = {
   plugins: {
     autoprefixer: {},
     '@tailwindcss/postcss': {},
-    cssnano: {
-      preset: 'default',
-    },
+    cssnano: {},
     // '@fullhuman/postcss-purgecss': {
     //   content: ['./app/**/*.tsx'],
     //   fontFace: false,
