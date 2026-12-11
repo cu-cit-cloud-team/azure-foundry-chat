@@ -87,7 +87,7 @@
     "react": "19.3.1",
     "react-compiler-runtime": "1.0.0",
     "react-dom": "19.3.1",
-    "react-error-boundary": "6.1.6",
+    "react-error-boundary": "6.1.7",
     "react-jsx-parser": "2.4.1",
     "remend": "1.5.1",
     "shiki": "4.6.1",
