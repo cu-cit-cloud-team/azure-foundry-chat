@@ -107,7 +107,7 @@
     "conventional-changelog-conventionalcommits": "10.4.1",
     "cssnano": "10.0.2",
     "cz-git": "1.14.1",
-    "eslint": "10.16.0",
+    "eslint": "10.17.0",
     "eslint-config-next": "16.5.1",
     "eslint-config-prettier": "10.2.0",
     "eslint-plugin-react-compiler": "19.1.0-rc.2",
@@ -125,7 +125,7 @@
   },
   "overrides": {
     "brace-expansion": "^5.1.2",
-    "eslint": "10.16.0",
+    "eslint": "10.17.0",
     "katex": "^0.19.1",
     "linkify-it": "^6.1.0",
     "minimatch": "^11.0.10",
