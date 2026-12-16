@@ -379,7 +379,7 @@ export async function POST(req: Request) {
       'claude-haiku-5-5': AZURE_ANTHROPIC_CLAUDE_HAIKU_55_DEPLOYMENT,
       'claude-sonnet-5-5': AZURE_ANTHROPIC_CLAUDE_SONNET_55_DEPLOYMENT,
       'claude-opus-5-5': AZURE_ANTHROPIC_CLAUDE_OPUS_55_DEPLOYMENT,
-      'DeepSeek-V4.1-Flash': AZURE_DEEPSEEK_V4_1_FLASH_DEPLOYMENT,
+      'DeepSeek-V4.1-Flash-1017': AZURE_DEEPSEEK_V4_1_FLASH_DEPLOYMENT,
       'grok-4.7': AZURE_XAI_GROK_4_7_DEPLOYMENT,
     };
 
@@ -412,21 +412,21 @@ export async function POST(req: Request) {
       abortSignal: req.signal,
     };
 
-    const useMcpServer = mcp === true && Boolean(MCP_SERVER_URL);
+    // const useMcpServer = mcp === true && Boolean(MCP_SERVER_URL);
 
     let mcpClient: Awaited<ReturnType<typeof createMCPClient>> | undefined;
     let mcpTools: ToolSet = {};
 
-    if (useMcpServer) {
-      mcpClient = await createMCPClient({
-        transport: {
-          type: 'http',
-          url: MCP_SERVER_URL as string,
-        },
-      });
+    // if (useMcpServer) {
+    //   mcpClient = await createMCPClient({
+    //     transport: {
+    //       type: 'http',
+    //       url: MCP_SERVER_URL as string,
+    //     },
+    //   });
 
-      mcpTools = (await mcpClient.tools()) as ToolSet;
-    }
+    //   mcpTools = (await mcpClient.tools()) as ToolSet;
+    // }
 
     // console.log(JSON.stringify(mcpTools, null, 2));
 

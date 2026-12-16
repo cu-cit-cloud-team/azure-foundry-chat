@@ -1,5 +1,5 @@
 import { useAtom } from 'jotai';
-import { CheckIcon, GlobeIcon, WrenchIcon } from 'lucide-react';
+import { CheckIcon, GlobeIcon } from 'lucide-react';
 import Image from 'next/image';
 import { memo, useCallback, useEffect, useRef, useState } from 'react';
 
@@ -316,7 +316,7 @@ export const Footer = memo(
                       : `${useWebSearch ? 'Disable' : 'Enable'} Web Search `}
                   </TooltipContent>
                 </Tooltip>
-                <Tooltip>
+                {/* <Tooltip>
                   <TooltipTrigger asChild>
                     <span className='inline-flex' role='presentation'>
                       <PromptInputButton
@@ -331,7 +331,7 @@ export const Footer = memo(
                   <TooltipContent side='top' align='start'>
                     {`${useMCP ? 'Disable' : 'Enable'} TDX MCP`}
                   </TooltipContent>
-                </Tooltip>
+                </Tooltip> */}
                 <ModelSelector
                   open={modelSelectorOpen}
                   onOpenChange={setModelSelectorOpen}
