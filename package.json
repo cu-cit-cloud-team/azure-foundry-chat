@@ -108,7 +108,7 @@
     "cssnano": "10.1.1",
     "cz-git": "1.14.1",
     "eslint": "10.17.0",
-    "eslint-config-next": "16.5.2",
+    "eslint-config-next": "16.5.3",
     "eslint-config-prettier": "10.2.0",
     "eslint-plugin-react-compiler": "19.1.0-rc.2",
     "oxfmt": "0.83.0",
