@@ -60,7 +60,7 @@
     "@streamdown/cjk": "1.0.8",
     "@streamdown/code": "2.0.2",
     "@streamdown/math": "1.1.0",
-    "@streamdown/mermaid": "1.0.6",
+    "@streamdown/mermaid": "2.0.0",
     "@xyflow/react": "13.1.0",
     "ai": "7.1.20",
     "ai-elements": "1.9.1",
