@@ -128,7 +128,7 @@
     "eslint": "10.17.0",
     "katex": "^0.19.1",
     "linkify-it": "^6.1.2",
-    "minimatch": "^11.0.13",
+    "minimatch": "^11.0.31",
     "postcss-selector-parser": "^7.2.1",
     "sharp": "^0.35.6",
     "zod": "^4.6.7"
